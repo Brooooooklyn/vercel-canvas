@@ -1771,9 +1771,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/node@npm:^30.0.0":
-  version: 30.0.0
-  resolution: "@vercel/node@npm:30.0.0"
+"@vercel/node@npm:^34.0.0":
+  version: 34.0.0
+  resolution: "@vercel/node@npm:34.0.0"
   dependencies:
     "@edge-runtime/node-utils": "npm:2.3.0"
     "@edge-runtime/primitives": "npm:4.1.0"
@@ -1797,8 +1797,8 @@ __metadata:
     typescript: "npm:typescript@5.9.3"
     undici: "npm:5.28.4"
   peerDependencies:
-    "@vercel/build-utils": 15.3.0
-  checksum: 10c0/7fc7c00966818128707759a59ca5da7485d0a0de58ee047b43efd1af5f8b9dda94f37d354f37391a40f80e7a8da3ee217dcf2d4e720b6485592ece542104ef93
+    "@vercel/build-utils": 15.7.0
+  checksum: 10c0/1610410e1ab240a8b0c33437e5fbc21c01720dfb0021df48f55cda76b7ced01e87d4bc11e5e808e0dd96af0e3ebf431d16e9e3b32e57b570c1f5a7ff0359d91b
   languageName: node
   linkType: hard
 
@@ -3868,7 +3868,7 @@ __metadata:
   resolution: "skr-canvas-vercel@workspace:."
   dependencies:
     "@napi-rs/canvas": "npm:^1.0.0"
-    "@vercel/node": "npm:^30.0.0"
+    "@vercel/node": "npm:^34.0.0"
     vercel: "npm:^65.0.0"
   languageName: unknown
   linkType: soft
