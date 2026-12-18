@@ -445,143 +445,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@koromix/koffi-android-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-android-arm64@npm:3.3.3"
-  conditions: os=android & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-android-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-android-x64@npm:3.3.3"
-  conditions: os=android & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-darwin-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-darwin-arm64@npm:3.3.3"
-  conditions: os=darwin & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-darwin-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-darwin-x64@npm:3.3.3"
-  conditions: os=darwin & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-freebsd-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-freebsd-arm64@npm:3.3.3"
-  conditions: os=freebsd & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-freebsd-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-freebsd-ia32@npm:3.3.3"
-  conditions: os=freebsd & cpu=ia32
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-freebsd-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-freebsd-x64@npm:3.3.3"
-  conditions: os=freebsd & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-linux-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-arm64@npm:3.3.3"
-  conditions: os=linux & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-linux-arm@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-arm@npm:3.3.3"
-  conditions: os=linux & cpu=arm
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-linux-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-ia32@npm:3.3.3"
-  conditions: os=linux & cpu=ia32
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-linux-loong64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-loong64@npm:3.3.3"
-  conditions: os=linux & cpu=loong64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-linux-ppc64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-ppc64@npm:3.3.3"
-  conditions: os=linux & cpu=ppc64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-linux-riscv64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-riscv64@npm:3.3.3"
-  conditions: os=linux & cpu=riscv64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-linux-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-x64@npm:3.3.3"
-  conditions: os=linux & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-openbsd-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-openbsd-arm64@npm:3.3.3"
-  conditions: os=openbsd & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-openbsd-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-openbsd-ia32@npm:3.3.3"
-  conditions: os=openbsd & cpu=ia32
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-openbsd-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-openbsd-x64@npm:3.3.3"
-  conditions: os=openbsd & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-win32-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-win32-arm64@npm:3.3.3"
-  conditions: os=win32 & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-win32-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-win32-ia32@npm:3.3.3"
-  conditions: os=win32 & cpu=ia32
-  languageName: node
-  linkType: hard
-
-"@koromix/koffi-win32-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-win32-x64@npm:3.3.3"
-  conditions: os=win32 & cpu=x64
+"@isaacs/nonrecursive-glob-match@npm:^1.1.4":
+  version: 1.1.4
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.4"
+  checksum: 10c0/e8a66fa2c131a376e0709fa1cca94569383cf4569bd6c4b13f7ce67c3ee3e517e92813736096c62889f33a1521d43a6df241da51788477767dd9415dbef4d911
   languageName: node
   linkType: hard
 
@@ -1363,12 +1230,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/backends@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/backends@npm:24.0.1"
+"@types/node@npm:22.19.19":
+  version: 22.19.19
+  resolution: "@types/node@npm:22.19.19"
   dependencies:
-    "@vercel/nft": "npm:1.10.0"
-    "@vercel/static-config": "npm:3.4.4"
+    undici-types: "npm:~6.21.0"
+  checksum: 10c0/402e0f088c94cabda3cd721546bd8e4e75e098e0b342f6e03b90ca1e19c28986f9650112c64fcfd09fc8cebc0f8b20291a513153e90489331cf666e1e5503e16
+  languageName: node
+  linkType: hard
+
+"@vercel/backends@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/backends@npm:36.0.2"
+  dependencies:
+    "@vercel/nft": "npm:1.11.2"
+    "@vercel/static-config": "npm:3.4.7"
     execa: "npm:3.2.0"
     fs-extra: "npm:11.1.0"
     get-port: "npm:5.1.1"
@@ -1379,16 +1255,16 @@ __metadata:
     srvx: "npm:0.11.16"
     ts-morph: "npm:12.0.0"
     tsx: "npm:4.21.0"
-    zod: "npm:3.22.4"
+    zod: "npm:4.6.7"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/6c69999d8a1392cb90d72c2b04f83c530394489c609247961d56ec9996f06623d9b153eaa92ae887447df769472a5450b548f65f3a6e284dd4286367051999fb
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/301726443f43f3b868e33be57a53be7273d6b97d4cecf8f8ca2f29717fa7164700ea232e5dfb80e5530e3b9251052719d30f362345d07a21109db7cf777c3ae4
   languageName: node
   linkType: hard
 
-"@vercel/blob@npm:2.8.0":
-  version: 2.8.0
-  resolution: "@vercel/blob@npm:2.8.0"
+"@vercel/blob@npm:2.9.0":
+  version: 2.9.0
+  resolution: "@vercel/blob@npm:2.9.0"
   dependencies:
     "@vercel/oidc": "npm:^3.6.1"
     async-retry: "npm:^1.3.3"
@@ -1396,45 +1272,46 @@ __metadata:
     is-node-process: "npm:^1.2.0"
     throttleit: "npm:^2.1.0"
     undici: "npm:^6.23.0"
-  checksum: 10c0/86eb4d90b3716229259003954c8f7ddd65a32162b0d541aec84635846ff1ced3ab9160095453fe0efa4820e38a3a3d290db7c8f031bed7b832d73dc486cda888
+  checksum: 10c0/2b87a03e7761cea60e50af39c02de8c63dc262cf2b63689b73b4f7543f92ed85bd179de03af9016b08b2fcb0e2c6d3ec5fb21bcb567e0c86945f2541b7b64fdb
   languageName: node
   linkType: hard
 
-"@vercel/build-utils@npm:15.2.1":
-  version: 15.2.1
-  resolution: "@vercel/build-utils@npm:15.2.1"
+"@vercel/build-utils@npm:15.14.2":
+  version: 15.14.2
+  resolution: "@vercel/build-utils@npm:15.14.2"
   dependencies:
     cjs-module-lexer: "npm:1.2.3"
     es-module-lexer: "npm:1.5.0"
-  checksum: 10c0/c32ae7c7055e9c8947568f51f6ab7dcc27d04a6f39cd8f5023129fe44bac0f9e1ac8fff6bbb1e23a90d86b281c83db5be7700704fba26a2b75ea0b3bf59bf41b
+  checksum: 10c0/dd10b07e93f03b388bf9151af85683642670609b01b9bc69ffe2509f140b5e24971576fdc9997c35824dc1e387c88ddb5b64c382164fbce8f52d10550e833ec2
   languageName: node
   linkType: hard
 
-"@vercel/cervel@npm:0.1.92":
-  version: 0.1.92
-  resolution: "@vercel/cervel@npm:0.1.92"
+"@vercel/cervel@npm:0.1.109":
+  version: 0.1.109
+  resolution: "@vercel/cervel@npm:0.1.109"
   dependencies:
-    "@vercel/backends": "npm:24.0.1"
+    "@vercel/backends": "npm:36.0.2"
   bin:
     cervel: bin/cervel.mjs
-  checksum: 10c0/fe28a8f008d2e75bc6245d9cd7be515e719fdf01c14d851ea44db9ec4c0f19c01de91befc3f299cb0e1d9dad05b1218b0b88e8031b9da5069fbab00ea2fd1918
+  checksum: 10c0/9bd1d62788f55961f8cdae1121e59d4c93bf342ccd6aef583cfcff75c6befe7b091d0402057f08b8e86286c1f88bf74f2c86e99954487cc410d53b6ae2ac6167
   languageName: node
   linkType: hard
 
-"@vercel/cli-auth@npm:0.3.14":
-  version: 0.3.14
-  resolution: "@vercel/cli-auth@npm:0.3.14"
+"@vercel/cli-auth@npm:0.4.7":
+  version: 0.4.7
+  resolution: "@vercel/cli-auth@npm:0.4.7"
   dependencies:
     "@napi-rs/keyring": "npm:1.2.0"
-    "@vercel/cli-config": "npm:0.3.5"
+    "@vercel/cli-config": "npm:0.6.1"
     async-listen: "npm:3.0.0"
-    koffi: "npm:3.3.3"
     open: "npm:8.4.0"
-    zod: "npm:4.1.11"
-  dependenciesMeta:
+    zod: "npm:^4.6.6"
+  peerDependencies:
+    koffi: 3.3.3
+  peerDependenciesMeta:
     koffi:
       optional: true
-  checksum: 10c0/e3b89bbb01acd1bbf5ecdf826651a3f53454842250a2987bb4d4c49351ffebe885766e4e8401a7e63b6419b9da5ab5c05ba1b2e794820719e3678fd76ac9f598
+  checksum: 10c0/a04044ae6e2b8de4c56fae561c7028bf0f27d2320a7eae1bb4e62a4187a073750215bca4e052e3c2738fda919344f64ada66837957dbeeb0ccc549f604505fc1
   languageName: node
   linkType: hard
 
@@ -1448,13 +1325,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/cli-config@npm:0.3.5":
-  version: 0.3.5
-  resolution: "@vercel/cli-config@npm:0.3.5"
+"@vercel/cli-config@npm:0.6.1":
+  version: 0.6.1
+  resolution: "@vercel/cli-config@npm:0.6.1"
   dependencies:
-    xdg-app-paths: "npm:5"
-    zod: "npm:4.1.11"
-  checksum: 10c0/51765ea79c001d18b4836d1c072050aa9720b49c16df3d7d7fa66d670998d6ef3927cbfb78dbcda3e8fb124dbc8067466ffe53ffd8e7919ad395f163d30e61eb
+    xdg-app-paths: "npm:5.1.0"
+    zod: "npm:^4.6.6"
+  checksum: 10c0/1caa88adea46c388215fc7764f5d426878131c53716c0ef3a6c38e4e89553e89a3d9f828a04a8a896c79dbfe8bb8a92f5c2b27ca5028c2b4b6c6b5ccd84cc6e7
   languageName: node
   linkType: hard
 
@@ -1467,86 +1344,79 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/cli-support@npm:65.9.0":
-  version: 65.9.0
-  resolution: "@vercel/cli-support@npm:65.9.0"
+"@vercel/cli-support@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/cli-support@npm:69.4.0"
   dependencies:
-    "@vercel/backends": "npm:24.0.1"
-    "@vercel/blob": "npm:2.8.0"
-    "@vercel/build-utils": "npm:15.2.1"
-    "@vercel/cli-auth": "npm:0.3.14"
-    "@vercel/cli-config": "npm:0.3.5"
-    "@vercel/container": "npm:24.0.1"
-    "@vercel/detect-agent": "npm:1.2.7"
-    "@vercel/elysia": "npm:24.0.1"
-    "@vercel/express": "npm:24.0.1"
-    "@vercel/fastify": "npm:24.0.1"
+    "@vercel/backends": "npm:36.0.2"
+    "@vercel/blob": "npm:2.9.0"
+    "@vercel/build-utils": "npm:15.14.2"
+    "@vercel/cli-auth": "npm:0.4.7"
+    "@vercel/cli-config": "npm:0.6.1"
+    "@vercel/container": "npm:36.0.2"
+    "@vercel/detect-agent": "npm:2.0.0"
+    "@vercel/elysia": "npm:36.0.2"
+    "@vercel/express": "npm:36.0.2"
+    "@vercel/fastify": "npm:36.0.2"
     "@vercel/fun": "npm:1.3.6"
-    "@vercel/go": "npm:27.0.1"
-    "@vercel/h3": "npm:24.0.1"
-    "@vercel/hono": "npm:24.0.1"
-    "@vercel/hydrogen": "npm:25.0.1"
-    "@vercel/koa": "npm:24.0.1"
-    "@vercel/nestjs": "npm:24.0.1"
-    "@vercel/next": "npm:28.0.1"
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/prepare-flags-definitions": "npm:0.6.1"
-    "@vercel/python": "npm:30.0.1"
-    "@vercel/python-analysis": "npm:0.15.2"
-    "@vercel/redwood": "npm:26.0.1"
-    "@vercel/remix-builder": "npm:29.0.1"
-    "@vercel/ruby": "npm:26.0.1"
-    "@vercel/rust": "npm:25.0.1"
-    "@vercel/static-build": "npm:26.0.1"
+    "@vercel/go": "npm:39.0.2"
+    "@vercel/h3": "npm:36.0.2"
+    "@vercel/hono": "npm:36.0.2"
+    "@vercel/hydrogen": "npm:37.0.2"
+    "@vercel/koa": "npm:36.0.2"
+    "@vercel/nestjs": "npm:36.0.2"
+    "@vercel/next": "npm:40.0.2"
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/prepare-flags-definitions": "npm:0.8.0"
+    "@vercel/python": "npm:42.0.2"
+    "@vercel/python-analysis": "npm:0.16.3"
+    "@vercel/redwood": "npm:38.0.2"
+    "@vercel/remix-builder": "npm:41.0.2"
+    "@vercel/ruby": "npm:38.0.2"
+    "@vercel/rust": "npm:37.0.2"
+    "@vercel/static-build": "npm:38.0.2"
     chokidar: "npm:4.0.0"
+    debug: "npm:4.4.3"
     esbuild: "npm:0.27.0"
     jose: "npm:5.9.6"
     jsonc-parser: "npm:3.3.1"
     luxon: "npm:^3.4.0"
-    sandbox: "npm:4.11.1"
     smol-toml: "npm:1.5.2"
     undici: "npm:5.29.0"
     uuid: "npm:14.0.1"
-    zod: "npm:4.1.11"
-  conditions: (!os=darwin | !os=linux)
+    zod: "npm:4.6.7"
+  conditions: (os=aix | os=android | os=cloudabi | os=cygwin | os=freebsd | os=haiku | os=ios | os=netbsd | os=openbsd | os=openharmony | os=os390 | os=os400 | os=sunos)
   languageName: node
   linkType: hard
 
-"@vercel/container@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/container@npm:24.0.1"
+"@vercel/container@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/container@npm:36.0.2"
   dependencies:
     smol-toml: "npm:1.5.2"
     tar: "npm:7.5.11"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/afe9856e3d9883237805dd11c19d084d9c5e4276e17243359feedd2c43b1e31feacefa35ee8ae6a8a69a084f133f02d3cfdd276d83b1da351294755555dbcb26
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/e47fcd0a181ad9a0e698411e5ae75bbd6679f97c1eefc70e59c7b4479444b1e72bc9e1b77ae5afc439306de49f2541cff9c9f74cca53d62845cc53d0b12cedf3
   languageName: node
   linkType: hard
 
-"@vercel/detect-agent@npm:1.2.5":
-  version: 1.2.5
-  resolution: "@vercel/detect-agent@npm:1.2.5"
-  checksum: 10c0/1d121c251268e36b042b498acae5c57ff6fa4b4561b9e3c3c6891a36f92bfd9b1b61a51bdf5020185e2a96035ba24afa86523275767432fac85f1ed2b6bd75ec
+"@vercel/detect-agent@npm:2.0.0":
+  version: 2.0.0
+  resolution: "@vercel/detect-agent@npm:2.0.0"
+  checksum: 10c0/3d53a36122a92ef9895663677ef857c899169614ec7bade034eaacceab3acf1d2b281109af47b712137c88d85cc3f8ecf158a52c689d7c1de41ff06b8994e63e
   languageName: node
   linkType: hard
 
-"@vercel/detect-agent@npm:1.2.7":
-  version: 1.2.7
-  resolution: "@vercel/detect-agent@npm:1.2.7"
-  checksum: 10c0/3698a94a8275f6980d3f7b536c9a104e7b5c7b1080d0690a2768955742b1f38602adf15d180caf27d68779792dcc2bb0c8b389785db6933d7af9c50d2c3da434
-  languageName: node
-  linkType: hard
-
-"@vercel/elysia@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/elysia@npm:24.0.1"
+"@vercel/elysia@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/elysia@npm:36.0.2"
   dependencies:
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/static-config": "npm:3.4.7"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/c7ea047450861897b514316a36929330ff5b3575ec307429ee92674973a6c235819ca4d059ffd97f804fc205b6783e99ee673d8bc6d71a2343635d5105ffca03
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/7c7de09b88772dd17709dca9d0fef2d8d38d6ce43815c207e7250ec13b5aaf07f491dfcffc13630ce5343d94a659dee174d2f8033e3db6099c7a3aac6076d24e
   languageName: node
   linkType: hard
 
@@ -1557,33 +1427,39 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/express@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/express@npm:24.0.1"
-  dependencies:
-    "@vercel/cervel": "npm:0.1.92"
-    "@vercel/nft": "npm:1.10.0"
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/static-config": "npm:3.4.4"
-    fs-extra: "npm:11.1.0"
-    path-to-regexp: "npm:8.3.0"
-    ts-morph: "npm:12.0.0"
-    zod: "npm:3.22.4"
-  peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/037e0c3b4a3faa3998d4436c71ae2a576d73ea0f6fc56ee285be037620b00ab66154b849b724f74be3792f98bb36cb05c8b0e3033afeffe9a8a55ea332c39ba8
+"@vercel/error-utils@npm:2.2.4":
+  version: 2.2.4
+  resolution: "@vercel/error-utils@npm:2.2.4"
+  checksum: 10c0/3b3e7310812f0b8a1b2bd7c3cb0a0fd90eb6e9f647d12d4e79a20238dddcdafe97ef7b5f455b0f737663ffa043cd2804b524e509373523b07b07165cc0edda36
   languageName: node
   linkType: hard
 
-"@vercel/fastify@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/fastify@npm:24.0.1"
+"@vercel/express@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/express@npm:36.0.2"
   dependencies:
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/cervel": "npm:0.1.109"
+    "@vercel/nft": "npm:1.11.2"
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/static-config": "npm:3.4.7"
+    fs-extra: "npm:11.1.0"
+    path-to-regexp: "npm:8.3.0"
+    ts-morph: "npm:12.0.0"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/c308171cc59973f9be50cda52f10fdc4b163f7c94472d74f8fa09ffd65b3e14edfb68cf1d0bb6b920355b9b4ebc0c033d35010146d3bd08968d8766e8dfa6f61
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/e75045ac12496dfd22f8ca869dcc00d3b504b6f11e5887d393030c81a9170746ef2ca212f37b7a79ef9e6677d861b77ff2d89080f0f1e9532f78eff2b77b1052
+  languageName: node
+  linkType: hard
+
+"@vercel/fastify@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/fastify@npm:36.0.2"
+  dependencies:
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/static-config": "npm:3.4.7"
+  peerDependencies:
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/7f4d5f3c7e378a30762181fb035256e98bd988bfbc684f8ad973c928135a69f215862070d3270349a1ed8d00a5df39c33800bbd13890fd05c12503d9275b952d
   languageName: node
   linkType: hard
 
@@ -1611,110 +1487,110 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/gatsby-plugin-vercel-analytics@npm:1.0.12":
-  version: 1.0.12
-  resolution: "@vercel/gatsby-plugin-vercel-analytics@npm:1.0.12"
+"@vercel/gatsby-plugin-vercel-analytics@npm:1.0.14":
+  version: 1.0.14
+  resolution: "@vercel/gatsby-plugin-vercel-analytics@npm:1.0.14"
   dependencies:
     web-vitals: "npm:0.2.4"
-  checksum: 10c0/4835a25095c71b1c89d76cec7c7d304498771771f9f9a95374684086ccce0d1c151508f1e6771093073c2f1a7246ea2789bfc7c8bfe22a811c2ed7c201429cbb
+  checksum: 10c0/b89284843bd6ea64efdeecb234db5d2ac7c7e7d81ec938ba20d24f4d03b9039a49b9a7af6a4af10f993fa39b9a0ba3b869e877c282938f7b613627f70200578b
   languageName: node
   linkType: hard
 
-"@vercel/gatsby-plugin-vercel-builder@npm:2.2.84":
-  version: 2.2.84
-  resolution: "@vercel/gatsby-plugin-vercel-builder@npm:2.2.84"
+"@vercel/gatsby-plugin-vercel-builder@npm:2.2.101":
+  version: 2.2.101
+  resolution: "@vercel/gatsby-plugin-vercel-builder@npm:2.2.101"
   dependencies:
     "@sinclair/typebox": "npm:0.25.24"
-    "@vercel/build-utils": "npm:15.2.1"
+    "@vercel/build-utils": "npm:15.14.2"
     esbuild: "npm:0.27.0"
     etag: "npm:1.8.1"
     fs-extra: "npm:11.1.0"
-  checksum: 10c0/1034b35339d2dca34b57bdab433a0f706f07600ef4682473e18102740a34adbe98a8cf0774bc307bc3eedef8316f46f6ea93f81ee6d83e3a8a14cbef79715bc1
+  checksum: 10c0/c9cb6942dd6f2bc943e4b6f28d031da8b824f7374b076809a01544c4d1ce7cd894f44ffa59b66110f66a8f9389ca84fc2efe244f8d5ff1151b0a676a04406033
   languageName: node
   linkType: hard
 
-"@vercel/go@npm:27.0.1":
-  version: 27.0.1
-  resolution: "@vercel/go@npm:27.0.1"
+"@vercel/go@npm:39.0.2":
+  version: 39.0.2
+  resolution: "@vercel/go@npm:39.0.2"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/ab1ffc09cecd5e3f3f1953fb2599b13acfbd4d6dfb4e7537ed838d10d5ffba24cb33906c52170f462e7346cd7dbe584ab0b72cb99535b617fe7a5a36f55b3a21
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/c0f973c16f878f60ea91e44ab8dd0da3af8955b223a02d8f7b07018c2412db0a9bc76aa389933d182f922b2b9315c9bd500b02ad4e104b1f6f2b17f5a485e3de
   languageName: node
   linkType: hard
 
-"@vercel/h3@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/h3@npm:24.0.1"
+"@vercel/h3@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/h3@npm:36.0.2"
   dependencies:
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/static-config": "npm:3.4.7"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/d03187958f9864b5a26c24ece4106d94aaafe4d80bf92ba1eb95f10a2865e58d53095558e32d4de129dec130f833a4ad257223b978c29d2810638e35b754b121
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/9735121c0c48ca6d86c3ae5e0e9bd8582bd6830928f72abd1008c9d8b33cdaacaf9d11b879603e07e38f883af796a0e06302b090488da2d59b8739724f7d7d4c
   languageName: node
   linkType: hard
 
-"@vercel/hono@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/hono@npm:24.0.1"
+"@vercel/hono@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/hono@npm:36.0.2"
   dependencies:
-    "@vercel/nft": "npm:1.10.0"
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/nft": "npm:1.11.2"
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/static-config": "npm:3.4.7"
     fs-extra: "npm:11.1.0"
     path-to-regexp: "npm:8.3.0"
     ts-morph: "npm:12.0.0"
-    zod: "npm:3.22.4"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/f3e58d7b2a700667e6b4807f8dc9763e1987ca8184b28d9931d07b2dd9bb848cd7aa708e284f593b626ca3c09f764785e5fc03ea86ed6fc391f23c7fafa47584
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/8ee85943788265cfb47a56b06df36b93054060dbd7adc7ac595b2a45af08466ef44c1ebb82e0174df7e766a76fa3870c7915e7e40e7bebe70b5c9d25c01677d5
   languageName: node
   linkType: hard
 
-"@vercel/hydrogen@npm:25.0.1":
-  version: 25.0.1
-  resolution: "@vercel/hydrogen@npm:25.0.1"
+"@vercel/hydrogen@npm:37.0.2":
+  version: 37.0.2
+  resolution: "@vercel/hydrogen@npm:37.0.2"
   dependencies:
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/static-config": "npm:3.4.7"
     ts-morph: "npm:12.0.0"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/364ac72d23f66891c64075198551bb8e2ab7369d75d6a1a69474210dadef8da165daa3c5f614b2b2316c73c9a26ef55d6439bb8869b0138aa920badd2f7fd97d
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/a26b3716739197f47e32f7d402ff3e1e5209c773e0c9f847cbc52fa6931c0706e201101fc340b8463545bedf21fda0f7e6c191ebb442beecf6c88aaf4e51b531
   languageName: node
   linkType: hard
 
-"@vercel/koa@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/koa@npm:24.0.1"
+"@vercel/koa@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/koa@npm:36.0.2"
   dependencies:
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/static-config": "npm:3.4.7"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/3db25b7dc90db1dc9ef289a0c87a07b0d84f671459827c8b27f50ae3329e4a7841c2055c13052023e2004293f6a56644f3ed2d0fae35cc35107a4d733de42315
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/2dc3429b1d4ec6543548514d5819f2d65ee8d774fc1e01613db29474e3281c0672357edf22ec621f20a2e80ea20570594edf26722e62705af915ee0c9e2033fc
   languageName: node
   linkType: hard
 
-"@vercel/nestjs@npm:24.0.1":
-  version: 24.0.1
-  resolution: "@vercel/nestjs@npm:24.0.1"
+"@vercel/nestjs@npm:36.0.2":
+  version: 36.0.2
+  resolution: "@vercel/nestjs@npm:36.0.2"
   dependencies:
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/node": "npm:41.0.2"
+    "@vercel/static-config": "npm:3.4.7"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/1a628ca9e08f0388c5602962150cc7701fd042fc6745ba14d5f9dd9135f701709cb5e9cda186ee56b0dcd27d5679473eb0f2c468b8a5982d4b216dcfa236bd2b
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/d92df9a6fa1f54ab3209e3d89a8d1abb9615742062a8f6b875a0a948f3d6acac89971c9c665ad60136adb1254de05d9a3213e60142d6d8de8c315c5461a25fa0
   languageName: node
   linkType: hard
 
-"@vercel/next@npm:28.0.1":
-  version: 28.0.1
-  resolution: "@vercel/next@npm:28.0.1"
+"@vercel/next@npm:40.0.2":
+  version: 40.0.2
+  resolution: "@vercel/next@npm:40.0.2"
   dependencies:
-    "@vercel/nft": "npm:1.10.0"
+    "@vercel/container": "npm:36.0.2"
+    "@vercel/nft": "npm:1.11.2"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/76005b961e2e80d14e7af87923ced1a15333e731143d3938da2ad2395fabeb37c07ba67f0094416e9e4cb395d668c9339ed0b9ad01081ccfdf122cc45df39e63
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/4c7926b4046627a45e0ca23eeb3085ed9edeef686351c77e19fa93193cb22471f3f6d319e2c10f51a59c0a6c138064ba36c1eb33ee381005a5775ed98d2b4991
   languageName: node
   linkType: hard
 
@@ -1740,17 +1616,39 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/node@npm:29.0.1":
-  version: 29.0.1
-  resolution: "@vercel/node@npm:29.0.1"
+"@vercel/nft@npm:1.11.2":
+  version: 1.11.2
+  resolution: "@vercel/nft@npm:1.11.2"
+  dependencies:
+    "@mapbox/node-pre-gyp": "npm:^2.0.0"
+    "@rollup/pluginutils": "npm:^5.1.3"
+    acorn: "npm:^8.6.0"
+    acorn-import-attributes: "npm:^1.9.5"
+    async-sema: "npm:^3.1.1"
+    bindings: "npm:^1.4.0"
+    estree-walker: "npm:2.0.2"
+    glob: "npm:^14.0.6"
+    graceful-fs: "npm:^4.2.9"
+    node-gyp-build: "npm:^4.2.2"
+    picomatch: "npm:^4.0.4"
+    resolve-from: "npm:^5.0.0"
+  bin:
+    nft: out/cli.js
+  checksum: 10c0/e516c52019745131a267bd833b623de768489205c1e5718c44f371ee703b86c109a1ac50e1ce53e56f7ade87844be01274a148a4e1c84019f3b3448659cb96b8
+  languageName: node
+  linkType: hard
+
+"@vercel/node@npm:41.0.2":
+  version: 41.0.2
+  resolution: "@vercel/node@npm:41.0.2"
   dependencies:
     "@edge-runtime/node-utils": "npm:2.3.0"
     "@edge-runtime/primitives": "npm:4.1.0"
     "@edge-runtime/vm": "npm:3.2.0"
-    "@types/node": "npm:20.11.0"
-    "@vercel/error-utils": "npm:2.2.1"
-    "@vercel/nft": "npm:1.10.0"
-    "@vercel/static-config": "npm:3.4.4"
+    "@types/node": "npm:22.19.19"
+    "@vercel/error-utils": "npm:2.2.4"
+    "@vercel/nft": "npm:1.11.2"
+    "@vercel/static-config": "npm:3.4.7"
     async-listen: "npm:3.0.0"
     cjs-module-lexer: "npm:1.2.3"
     edge-runtime: "npm:2.5.9"
@@ -1766,8 +1664,8 @@ __metadata:
     typescript: "npm:typescript@5.9.3"
     undici: "npm:5.28.4"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/65b5958adb89891cb913d3367407e40e302d625b54f7007f62264a7566239d3e55aea8ff4f7e9c989b1b0e959d8ee01320a357946c36f0ad902cb0e1bff4a941
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/b3bcc60176ff9348ea08de507ca36ba6e846ca67fe95f90016607e105c3c4df9974fc34091dc330dd14e297a238d7e615fd65e5b180ffd52721d267781746d82
   languageName: node
   linkType: hard
 
@@ -1802,17 +1700,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/oidc@npm:4.0.0":
-  version: 4.0.0
-  resolution: "@vercel/oidc@npm:4.0.0"
-  dependencies:
-    "@vercel/cli-config": "npm:0.3.1"
-    "@vercel/cli-exec": "npm:1.0.1"
-    jose: "npm:^5.9.6"
-  checksum: 10c0/62806d8f574009e0186644026be6f610fc1c1826b3b7bca05ef46d7b2dc461da75f943cf83b216e827c1672b4c9f052b9693fe578b256d243aebd2f6d4278363
-  languageName: node
-  linkType: hard
-
 "@vercel/oidc@npm:^3.6.1":
   version: 3.8.10
   resolution: "@vercel/oidc@npm:3.8.10"
@@ -1824,122 +1711,101 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/prepare-flags-definitions@npm:0.6.1":
-  version: 0.6.1
-  resolution: "@vercel/prepare-flags-definitions@npm:0.6.1"
-  checksum: 10c0/a836a75f5851f7d8ad41894658e4194ee01e118350e7fdd6c4ebcecc648fe414ffc9f92e7cd6c693f6f6091b07d4148f24b582187672eb4ec00004f6794e8f15
+"@vercel/prepare-flags-definitions@npm:0.8.0":
+  version: 0.8.0
+  resolution: "@vercel/prepare-flags-definitions@npm:0.8.0"
+  checksum: 10c0/8072b8607708ea9231943846e5a18fb336f92db1c4b71b892128f5c9a3d9592d273339c3f51adcf1c346513d09c47a931462c2655031a5bb29fd1f373dcf17ed
   languageName: node
   linkType: hard
 
-"@vercel/python-analysis@npm:0.15.2":
-  version: 0.15.2
-  resolution: "@vercel/python-analysis@npm:0.15.2"
+"@vercel/python-analysis@npm:0.16.3":
+  version: 0.16.3
+  resolution: "@vercel/python-analysis@npm:0.16.3"
   dependencies:
     "@bytecodealliance/preview2-shim": "npm:0.17.6"
     fs-extra: "npm:11.1.1"
     js-yaml: "npm:4.1.1"
     minimatch: "npm:10.1.1"
     smol-toml: "npm:1.5.2"
-    zod: "npm:3.22.4"
-  checksum: 10c0/2484ce6fabcba620e8d11a9ba0185bcc0e1d4ce4a19196aaeac2fdd225131d6b328175571e8c4ad610f03d0e736d3f20a8c5f1ac27f1f7edd443a922c86fad62
+    zod: "npm:4.6.7"
+  checksum: 10c0/83afdaaa0eb737d10010001508bc5cd0eafe45a4a53397ef63c2521744c3244999c62c28dd50e5bbb6e793af16ab9618ec42d3c63b16de05282482f3e795852a
   languageName: node
   linkType: hard
 
-"@vercel/python@npm:30.0.1":
-  version: 30.0.1
-  resolution: "@vercel/python@npm:30.0.1"
+"@vercel/python@npm:42.0.2":
+  version: 42.0.2
+  resolution: "@vercel/python@npm:42.0.2"
   dependencies:
-    "@vercel/python-analysis": "npm:0.15.2"
+    "@vercel/python-analysis": "npm:0.16.3"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/395f57f2bd09086bd3c386960e52719d31dc4502763a96d435d695387ea43ca291f2806b0e7d70c9d211918ad6a248724096e2639893f2cd9dc3727880620d3d
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/e731fdebd53d7b69bef0dd1eafe25bcffe5536baa07280c401aca375b3992174005dfa350d0457090e2929f89dded6b00f788f62882fbf1afe112795c313d5c6
   languageName: node
   linkType: hard
 
-"@vercel/redwood@npm:26.0.1":
-  version: 26.0.1
-  resolution: "@vercel/redwood@npm:26.0.1"
+"@vercel/redwood@npm:38.0.2":
+  version: 38.0.2
+  resolution: "@vercel/redwood@npm:38.0.2"
   dependencies:
-    "@vercel/nft": "npm:1.10.0"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/nft": "npm:1.11.2"
+    "@vercel/static-config": "npm:3.4.7"
     semver: "npm:6.3.1"
     ts-morph: "npm:12.0.0"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/7c7407e8e45931f7648a5c8204c0e03379b36de2da9a38a69c7e7536b534f66ab70ee1bdc9c9cb87c75978639ea4b19804c0fe0a70284d0a562ad1f3ae52e439
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/772291a46a3f4d0a9defba70785cf7ebd505929cd27096c26c4f7d5f4ac08ff2fc26aef2aa108745d49fab9fc4ed0ddb03be76105474eb4fcf4ee41224210c10
   languageName: node
   linkType: hard
 
-"@vercel/remix-builder@npm:29.0.1":
-  version: 29.0.1
-  resolution: "@vercel/remix-builder@npm:29.0.1"
+"@vercel/remix-builder@npm:41.0.2":
+  version: 41.0.2
+  resolution: "@vercel/remix-builder@npm:41.0.2"
   dependencies:
-    "@vercel/error-utils": "npm:2.2.1"
-    "@vercel/nft": "npm:1.10.0"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/error-utils": "npm:2.2.4"
+    "@vercel/nft": "npm:1.11.2"
+    "@vercel/static-config": "npm:3.4.7"
     path-to-regexp: "npm:6.1.0"
     path-to-regexp-updated: "npm:path-to-regexp@6.3.0"
     ts-morph: "npm:12.0.0"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/10b2a44aff50a9ba66cb53f225953cd85613b1b9bb48426c52b9835722b12af2f63638f09c10e4d4d07a2d9037cb9ec8c7245186f39538c81a6c1b995e210188
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/ead29ea863e441f3d26ae9f8256e1a229ad8e400fdf50932612f1fbe2c0b348565647fd3306ab2113906b872f042452af60026904019a951327653e74f0316c4
   languageName: node
   linkType: hard
 
-"@vercel/ruby@npm:26.0.1":
-  version: 26.0.1
-  resolution: "@vercel/ruby@npm:26.0.1"
+"@vercel/ruby@npm:38.0.2":
+  version: 38.0.2
+  resolution: "@vercel/ruby@npm:38.0.2"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/d0815ab03c017ce505012a31bc3f4bb6060688e3c0ba7835a0c1502dc69b3c0e63291f76885f691eb29f75ccad79f6a0fd9715723d0fb7336a92c7deb288ba74
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/27b656d64755b9c76bbc7952259a527ddd08a6ffb62b4d794d9e9a11c5ea3f8a27a7015faa1f1ec427fd8dc08fff1f7746de3bee2035b14db7ba2852e1537139
   languageName: node
   linkType: hard
 
-"@vercel/rust@npm:25.0.1":
-  version: 25.0.1
-  resolution: "@vercel/rust@npm:25.0.1"
+"@vercel/rust@npm:37.0.2":
+  version: 37.0.2
+  resolution: "@vercel/rust@npm:37.0.2"
   dependencies:
     execa: "npm:5"
     get-port: "npm:5.1.1"
     smol-toml: "npm:1.5.2"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/985f28477a26f3950fee35cad4aa2e8346de735ddb9c6e5c71d634c1fbc1b0c3291d033cf64440f819ebd784a21c91cbe9db86acaa7b9279baf89c55568b997c
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/1ea6c1b88ec3db1fbac95188d3d56b837f11a022a9053e1d0cd367d96161138996ad21881704c3dfad835838d02c517d27d36848e8ca77f84a85520328bc9f0a
   languageName: node
   linkType: hard
 
-"@vercel/sandbox@npm:3.9.1":
-  version: 3.9.1
-  resolution: "@vercel/sandbox@npm:3.9.1"
+"@vercel/static-build@npm:38.0.2":
+  version: 38.0.2
+  resolution: "@vercel/static-build@npm:38.0.2"
   dependencies:
-    "@vercel/detect-agent": "npm:1.2.5"
-    "@vercel/oidc": "npm:4.0.0"
-    "@workflow/serde": "npm:4.1.0-beta.2"
-    async-retry: "npm:1.3.3"
-    jose: "npm:6.2.3"
-    jsonlines: "npm:0.1.1"
-    lru-cache: "npm:^10.4.3"
-    ms: "npm:2.1.3"
-    picocolors: "npm:^1.1.1"
-    tar-stream: "npm:3.1.7"
-    undici: "npm:^7.27.1"
-    xdg-app-paths: "npm:5.1.0"
-    zod: "npm:^4.1.1"
-  checksum: 10c0/c32ee30c0f3f8a839c1033e560afb0a2c69c281792c12f19179eb3e0d744b9e68eb84247cc7fa80419ccc2376b6b12eb6cece35166eb56bfb94a3f264f94a073
-  languageName: node
-  linkType: hard
-
-"@vercel/static-build@npm:26.0.1":
-  version: 26.0.1
-  resolution: "@vercel/static-build@npm:26.0.1"
-  dependencies:
-    "@vercel/gatsby-plugin-vercel-analytics": "npm:1.0.12"
-    "@vercel/gatsby-plugin-vercel-builder": "npm:2.2.84"
-    "@vercel/static-config": "npm:3.4.4"
+    "@vercel/gatsby-plugin-vercel-analytics": "npm:1.0.14"
+    "@vercel/gatsby-plugin-vercel-builder": "npm:2.2.101"
+    "@vercel/static-config": "npm:3.4.7"
     ts-morph: "npm:12.0.0"
   peerDependencies:
-    "@vercel/build-utils": 15.2.1
-  checksum: 10c0/c8e5bfeae8de7795e6766a5f3d9c099c5851f8e53760088b9507cd3f23bf3f959a9819205e856709d89681c74bb6822be056a803361d91185acdc448ca862270
+    "@vercel/build-utils": 15.14.2
+  checksum: 10c0/0b544b07611400125bcf45c3e60abf4739b32530608cf9f9ea8c599db03060b3d6355b2310b2ea687dd51b08e2eaeb8e025990ea422817d1d48251e03816bd34
   languageName: node
   linkType: hard
 
@@ -1955,52 +1821,71 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/vc-native-darwin-arm64@npm:65.9.0":
-  version: 65.9.0
-  resolution: "@vercel/vc-native-darwin-arm64@npm:65.9.0"
+"@vercel/static-config@npm:3.4.7":
+  version: 3.4.7
+  resolution: "@vercel/static-config@npm:3.4.7"
+  dependencies:
+    ajv: "npm:8.6.3"
+    json-schema-to-ts: "npm:1.6.4"
+    oxc-parser: "npm:0.121.0"
+    ts-morph: "npm:12.0.0"
+  checksum: 10c0/41f4bc708c6737e891864c0c7c8e7329d08abe55cf67983066967752df35a399cbdfb88d3eae0ca7171d228780fe8bdb2f947d871b467d36b8ba81e12e288e06
+  languageName: node
+  linkType: hard
+
+"@vercel/vc-native-darwin-arm64@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-darwin-arm64@npm:69.4.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@vercel/vc-native-darwin-x64@npm:65.9.0":
-  version: 65.9.0
-  resolution: "@vercel/vc-native-darwin-x64@npm:65.9.0"
+"@vercel/vc-native-darwin-x64@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-darwin-x64@npm:69.4.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@vercel/vc-native-linux-arm64-musl@npm:65.9.0":
-  version: 65.9.0
-  resolution: "@vercel/vc-native-linux-arm64-musl@npm:65.9.0"
+"@vercel/vc-native-linux-arm64-musl@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-linux-arm64-musl@npm:69.4.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@vercel/vc-native-linux-arm64@npm:65.9.0":
-  version: 65.9.0
-  resolution: "@vercel/vc-native-linux-arm64@npm:65.9.0"
+"@vercel/vc-native-linux-arm64@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-linux-arm64@npm:69.4.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@vercel/vc-native-linux-x64-musl@npm:65.9.0":
-  version: 65.9.0
-  resolution: "@vercel/vc-native-linux-x64-musl@npm:65.9.0"
+"@vercel/vc-native-linux-x64-musl@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-linux-x64-musl@npm:69.4.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@vercel/vc-native-linux-x64@npm:65.9.0":
-  version: 65.9.0
-  resolution: "@vercel/vc-native-linux-x64@npm:65.9.0"
+"@vercel/vc-native-linux-x64@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-linux-x64@npm:69.4.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@workflow/serde@npm:4.1.0-beta.2":
-  version: 4.1.0-beta.2
-  resolution: "@workflow/serde@npm:4.1.0-beta.2"
-  checksum: 10c0/c84efdb22106ab77d95873022de1b645b1ac7288d85a78e74946c11b83fb22a89e301da649aa0750e1f65ff4655a5d7bf02d27b5022aff86ef4d3d8362a97fe7
+"@vercel/vc-native-win32-arm64@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-win32-arm64@npm:69.4.0"
+  conditions: os=win32 & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@vercel/vc-native-win32-x64@npm:69.4.0":
+  version: 69.4.0
+  resolution: "@vercel/vc-native-win32-x64@npm:69.4.0"
+  conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
@@ -2090,7 +1975,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"async-retry@npm:1.3.3, async-retry@npm:^1.3.3":
+"async-retry@npm:^1.3.3":
   version: 1.3.3
   resolution: "async-retry@npm:1.3.3"
   dependencies:
@@ -2106,18 +1991,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"b4a@npm:^1.6.4":
-  version: 1.9.0
-  resolution: "b4a@npm:1.9.0"
-  peerDependencies:
-    react-native-b4a: "*"
-  peerDependenciesMeta:
-    react-native-b4a:
-      optional: true
-  checksum: 10c0/6a337fd6d11dc2f110153a38ad9a981081fc28758605eb1c9f49ec9a9ffbe17a6cb96a9d8f440d1def04030ccd41152cde359d35e73ba944583af1687106b6b2
-  languageName: node
-  linkType: hard
-
 "balanced-match@npm:^1.0.0":
   version: 1.0.2
   resolution: "balanced-match@npm:1.0.2"
@@ -2129,18 +2002,6 @@ __metadata:
   version: 4.0.4
   resolution: "balanced-match@npm:4.0.4"
   checksum: 10c0/07e86102a3eb2ee2a6a1a89164f29d0dbaebd28f2ca3f5ca786f36b8b23d9e417eb3be45a4acf754f837be5ac0a2317de90d3fcb7f4f4dc95720a1f36b26a17b
-  languageName: node
-  linkType: hard
-
-"bare-events@npm:^2.7.0":
-  version: 2.9.2
-  resolution: "bare-events@npm:2.9.2"
-  peerDependencies:
-    bare-abort-controller: "*"
-  peerDependenciesMeta:
-    bare-abort-controller:
-      optional: true
-  checksum: 10c0/1aff2704e69a0bde978d6e768ebc13e8c21f36bee436b82e98a15f614d2f3b15ed6c894ffa0cfee2ba31baac17ccf9ea6cbe2c48d112a2fc5f6e42ed84f9d31a
   languageName: node
   linkType: hard
 
@@ -2163,12 +2024,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^5.0.8":
-  version: 5.0.12
-  resolution: "brace-expansion@npm:5.0.12"
+"brace-expansion@npm:^5.0.12, brace-expansion@npm:^5.0.8":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
   dependencies:
     balanced-match: "npm:^4.0.2"
-  checksum: 10c0/a40ac64d3bdb5bb222456514d3633c1f627f03b844f509c69e70f98b78be0ce85e21b44bbfecdd0ddd4cc0855ca4242b41ea96ddccf88c7c3c7a84405474bb3a
+  checksum: 10c0/853d067337ae8a971ef55c0883d7145b3eba1582fb673de8933ba6215868dfb1ba299081549a98e4d80a84efdb81bc5dfd4d6657c26892ffc59f3da8d6969314
   languageName: node
   linkType: hard
 
@@ -2264,7 +2125,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"debug@npm:4, debug@npm:^4.4.1":
+"debug@npm:4, debug@npm:4.4.3":
   version: 4.4.3
   resolution: "debug@npm:4.4.3"
   dependencies:
@@ -2557,15 +2418,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"events-universal@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "events-universal@npm:1.0.1"
-  dependencies:
-    bare-events: "npm:^2.7.0"
-  checksum: 10c0/a1d9a5e9f95843650f8ec240dd1221454c110189a9813f32cdf7185759b43f1f964367ac7dca4ebc69150b59043f2d77c7e122b0d03abf7c25477ea5494785a5
-  languageName: node
-  linkType: hard
-
 "execa@npm:3.2.0":
   version: 3.2.0
   resolution: "execa@npm:3.2.0"
@@ -2612,13 +2464,6 @@ __metadata:
   version: 3.1.3
   resolution: "fast-deep-equal@npm:3.1.3"
   checksum: 10c0/40dedc862eb8992c54579c66d914635afbec43350afbbe991235fdcb4e3a8d5af1b23ae7e79bef7d4882d0ecee06c3197488026998fb19f72dc95acff1d1b1d0
-  languageName: node
-  linkType: hard
-
-"fast-fifo@npm:^1.2.0, fast-fifo@npm:^1.3.2":
-  version: 1.3.2
-  resolution: "fast-fifo@npm:1.3.2"
-  checksum: 10c0/d53f6f786875e8b0529f784b59b4b05d4b5c31c651710496440006a398389a579c8dbcd2081311478b5bf77f4b0b21de69109c5a4eabea9d8e8783d1eb864e4c
   languageName: node
   linkType: hard
 
@@ -2781,6 +2626,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"glob@npm:^14.0.6":
+  version: 14.0.9
+  resolution: "glob@npm:14.0.9"
+  dependencies:
+    minimatch: "npm:^11.0.8"
+    minipass: "npm:^7.1.3"
+    path-scurry: "npm:^3.0.0"
+  checksum: 10c0/61f17b5cdf8dc26d3e6a5d98a407bf97fcec862fb6c1fb06c3531b348a309431f6c9c1622ce499dee13ecf454e92a06507139f5e14ddad53caadd3ff7c0ed4ac
+  languageName: node
+  linkType: hard
+
 "graceful-fs@npm:^4.1.6, graceful-fs@npm:^4.2.0, graceful-fs@npm:^4.2.6, graceful-fs@npm:^4.2.9":
   version: 4.2.11
   resolution: "graceful-fs@npm:4.2.11"
@@ -2924,13 +2780,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jose@npm:6.2.3":
-  version: 6.2.3
-  resolution: "jose@npm:6.2.3"
-  checksum: 10c0/aa91bccba22cc84d86308f833749bcb0b00441e35c24e0ac79abeac5f76dc62d47bdef9c1da6a0c609f5da6478595f52b252085888b89dbdb163861e40ea4188
-  languageName: node
-  linkType: hard
-
 "jose@npm:^5.9.6":
   version: 5.10.0
   resolution: "jose@npm:5.10.0"
@@ -2983,89 +2832,6 @@ __metadata:
     graceful-fs:
       optional: true
   checksum: 10c0/e1abf000ecee9942d4d028a8e02dc752617face227d72afd1cfb2187e2433079e625bf82b807a313689db71b6472c6b2b389a2340d2798737b1199a39631c28a
-  languageName: node
-  linkType: hard
-
-"jsonlines@npm:0.1.1":
-  version: 0.1.1
-  resolution: "jsonlines@npm:0.1.1"
-  checksum: 10c0/3f7af3d989680c330babe6aad2f53bb7ba8b4a0b7e3e93af8842423ebc263b4f9ce62ae154555079434e5881a8b3c58149bc4272e2fe8d96fa843cdb9caf2c8b
-  languageName: node
-  linkType: hard
-
-"koffi@npm:3.3.3":
-  version: 3.3.3
-  resolution: "koffi@npm:3.3.3"
-  dependencies:
-    "@koromix/koffi-android-arm64": "npm:3.3.3"
-    "@koromix/koffi-android-x64": "npm:3.3.3"
-    "@koromix/koffi-darwin-arm64": "npm:3.3.3"
-    "@koromix/koffi-darwin-x64": "npm:3.3.3"
-    "@koromix/koffi-freebsd-arm64": "npm:3.3.3"
-    "@koromix/koffi-freebsd-ia32": "npm:3.3.3"
-    "@koromix/koffi-freebsd-x64": "npm:3.3.3"
-    "@koromix/koffi-linux-arm": "npm:3.3.3"
-    "@koromix/koffi-linux-arm64": "npm:3.3.3"
-    "@koromix/koffi-linux-ia32": "npm:3.3.3"
-    "@koromix/koffi-linux-loong64": "npm:3.3.3"
-    "@koromix/koffi-linux-ppc64": "npm:3.3.3"
-    "@koromix/koffi-linux-riscv64": "npm:3.3.3"
-    "@koromix/koffi-linux-x64": "npm:3.3.3"
-    "@koromix/koffi-openbsd-arm64": "npm:3.3.3"
-    "@koromix/koffi-openbsd-ia32": "npm:3.3.3"
-    "@koromix/koffi-openbsd-x64": "npm:3.3.3"
-    "@koromix/koffi-win32-arm64": "npm:3.3.3"
-    "@koromix/koffi-win32-ia32": "npm:3.3.3"
-    "@koromix/koffi-win32-x64": "npm:3.3.3"
-  dependenciesMeta:
-    "@koromix/koffi-android-arm64":
-      optional: true
-    "@koromix/koffi-android-x64":
-      optional: true
-    "@koromix/koffi-darwin-arm64":
-      optional: true
-    "@koromix/koffi-darwin-x64":
-      optional: true
-    "@koromix/koffi-freebsd-arm64":
-      optional: true
-    "@koromix/koffi-freebsd-ia32":
-      optional: true
-    "@koromix/koffi-freebsd-x64":
-      optional: true
-    "@koromix/koffi-linux-arm":
-      optional: true
-    "@koromix/koffi-linux-arm64":
-      optional: true
-    "@koromix/koffi-linux-ia32":
-      optional: true
-    "@koromix/koffi-linux-loong64":
-      optional: true
-    "@koromix/koffi-linux-ppc64":
-      optional: true
-    "@koromix/koffi-linux-riscv64":
-      optional: true
-    "@koromix/koffi-linux-x64":
-      optional: true
-    "@koromix/koffi-openbsd-arm64":
-      optional: true
-    "@koromix/koffi-openbsd-ia32":
-      optional: true
-    "@koromix/koffi-openbsd-x64":
-      optional: true
-    "@koromix/koffi-win32-arm64":
-      optional: true
-    "@koromix/koffi-win32-ia32":
-      optional: true
-    "@koromix/koffi-win32-x64":
-      optional: true
-  checksum: 10c0/85c240b59ff896261b592b31146f929fb5f419203371a97ea911d23c543bba22233406b27a39d599c8709e93092cfd7a46816099d9152355350d471077384468
-  languageName: node
-  linkType: hard
-
-"lru-cache@npm:^10.4.3":
-  version: 10.4.3
-  resolution: "lru-cache@npm:10.4.3"
-  checksum: 10c0/ebd04fbca961e6c1d6c0af3799adcc966a1babe798f685bb84e6599266599cd95d94630b10262f5424539bc4640107e8a33aa28585374abf561d30d16f4b39fb
   languageName: node
   linkType: hard
 
@@ -3170,6 +2936,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.8":
+  version: 11.0.15
+  resolution: "minimatch@npm:11.0.15"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.4"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/483b97f53905c57b547bb61057acba67beb8b5f5e57a62313448452a1b2e61aa2a380e0b0759d08e2802e4f667aa2a6f4d94e329d36fd3bf02e05964e92af4d3
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^3.0.4":
   version: 3.1.5
   resolution: "minimatch@npm:3.1.5"
@@ -3225,7 +3001,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ms@npm:2.1.3, ms@npm:^2.1.3":
+"ms@npm:^2.1.3":
   version: 2.1.3
   resolution: "ms@npm:2.1.3"
   checksum: 10c0/d924b57e7312b3b63ad21fc5b3dc0af5e78d61a1fc7cfb5457edaf26326bf62be5307cc87ffb6862ef1c2b33b0233cdb5d4f01c4c958cc0d660948b65a287a48
@@ -3549,6 +3325,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"path-scurry@npm:^3.0.0":
+  version: 3.0.3
+  resolution: "path-scurry@npm:3.0.3"
+  dependencies:
+    lru-cache: "npm:^11.0.0"
+    minipass: "npm:^7.1.2"
+  checksum: 10c0/e8e932f7cc2406af6111528bead805a986cc01a572af3918f6ab167b467eb544dbd6f7fbdcf47460e6f4e80b4add5fa399ab341c65ca068f030f97ca63bc0ed0
+  languageName: node
+  linkType: hard
+
 "path-to-regexp-updated@npm:path-to-regexp@6.3.0":
   version: 6.3.0
   resolution: "path-to-regexp@npm:6.3.0"
@@ -3588,13 +3374,6 @@ __metadata:
   version: 1.0.0
   resolution: "picocolors@npm:1.0.0"
   checksum: 10c0/20a5b249e331c14479d94ec6817a182fd7a5680debae82705747b2db7ec50009a5f6648d0621c561b0572703f84dbef0858abcbd5856d3c5511426afcb1961f7
-  languageName: node
-  linkType: hard
-
-"picocolors@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "picocolors@npm:1.1.1"
-  checksum: 10c0/e2e3e8170ab9d7c7421969adaa7e1b31434f789afb9b3f115f6b96d91945041ac3ceb02e9ec6fe6510ff036bcc0bf91e69a1772edc0b707e12b19c0f2d6bcf58
   languageName: node
   linkType: hard
 
@@ -3781,22 +3560,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sandbox@npm:4.11.1":
-  version: 4.11.1
-  resolution: "sandbox@npm:4.11.1"
-  dependencies:
-    "@vercel/sandbox": "npm:3.9.1"
-    async-retry: "npm:1.3.3"
-    debug: "npm:^4.4.1"
-    ws: "npm:^8.21.0"
-    zod: "npm:^4.1.1"
-  bin:
-    sandbox: bin/sandbox.mjs
-    sbx: bin/sandbox.mjs
-  checksum: 10c0/e825c6e80e73e31365e76c841e07b15d455cdc8be279b49825431bb2a6d0dc4fbf2a4f73f8406a513016a0e9654b1e4b02ea0c8b5d120df760f096f59310a06f
-  languageName: node
-  linkType: hard
-
 "semver@npm:6.3.1":
   version: 6.3.1
   resolution: "semver@npm:6.3.1"
@@ -3869,7 +3632,7 @@ __metadata:
   dependencies:
     "@napi-rs/canvas": "npm:^1.0.0"
     "@vercel/node": "npm:^30.0.0"
-    vercel: "npm:^65.0.0"
+    vercel: "npm:^69.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3903,32 +3666,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"streamx@npm:^2.15.0":
-  version: 2.28.1
-  resolution: "streamx@npm:2.28.1"
-  dependencies:
-    events-universal: "npm:^1.0.0"
-    fast-fifo: "npm:^1.3.2"
-    text-decoder: "npm:^1.1.0"
-  checksum: 10c0/90871d76712ad9e00f555ffcb0d33bcbf6823cc2237e8868dcb30666ec76ae34157049042e3cd3251698278ebedf153291026eec7c87ad05c746178a35405f64
-  languageName: node
-  linkType: hard
-
 "strip-final-newline@npm:^2.0.0":
   version: 2.0.0
   resolution: "strip-final-newline@npm:2.0.0"
   checksum: 10c0/bddf8ccd47acd85c0e09ad7375409d81653f645fda13227a9d459642277c253d877b68f2e5e4d819fe75733b0e626bac7e954c04f3236f6d196f79c94fa4a96f
-  languageName: node
-  linkType: hard
-
-"tar-stream@npm:3.1.7":
-  version: 3.1.7
-  resolution: "tar-stream@npm:3.1.7"
-  dependencies:
-    b4a: "npm:^1.6.4"
-    fast-fifo: "npm:^1.2.0"
-    streamx: "npm:^2.15.0"
-  checksum: 10c0/a09199d21f8714bd729993ac49b6c8efcb808b544b89f23378ad6ffff6d1cb540878614ba9d4cfec11a64ef39e1a6f009a5398371491eb1fda606ffc7f70f718
   languageName: node
   linkType: hard
 
@@ -3955,15 +3696,6 @@ __metadata:
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
   checksum: 10c0/1311f6be85a8157ac4c9147bae43e13923d2a1aae15e4aa1bd5239e4e03d2cf53cfe103dde7f35832fbb4c938b042856bc8e9a0afd29abd05e2d1608788c4fea
-  languageName: node
-  linkType: hard
-
-"text-decoder@npm:^1.1.0":
-  version: 1.2.7
-  resolution: "text-decoder@npm:1.2.7"
-  dependencies:
-    b4a: "npm:^1.6.4"
-  checksum: 10c0/929938ed154fbadb660a7f3d1aca30b7e53649a731af7583168fcfba0c158046325d35d945926e2a512bb62d1a49a7818151c987ea38b48853f01e1615722fc5
   languageName: node
   linkType: hard
 
@@ -4106,6 +3838,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"undici-types@npm:~6.21.0":
+  version: 6.21.0
+  resolution: "undici-types@npm:6.21.0"
+  checksum: 10c0/c01ed51829b10aa72fc3ce64b747f8e74ae9b60eafa19a7b46ef624403508a54c526ffab06a14a26b3120d055e1104d7abe7c9017e83ced038ea5cf52f8d5e04
+  languageName: node
+  linkType: hard
+
 "undici@npm:5.28.4":
   version: 5.28.4
   resolution: "undici@npm:5.28.4"
@@ -4128,13 +3867,6 @@ __metadata:
   version: 6.29.1
   resolution: "undici@npm:6.29.1"
   checksum: 10c0/2d6970289fcbaca69a484e968fbb5e6fdadf7d9bff30bb5476f71b619d143ec76df1c75a309ac3cb3b3d78238793c613dcaad47dc9d92b63f9e8e73b86ffec23
-  languageName: node
-  linkType: hard
-
-"undici@npm:^7.27.1":
-  version: 7.30.1
-  resolution: "undici@npm:7.30.1"
-  checksum: 10c0/c838089b010e8e28a9a5358d4bf4621e0c8d7bb70058b23e819667349c4c0b6791a7c8bc9bbe94ff0923db132faae0d9d9592b9743eda4f2b49466fa57482213
   languageName: node
   linkType: hard
 
@@ -4177,54 +3909,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vercel@npm:^65.0.0":
-  version: 65.9.0
-  resolution: "vercel@npm:65.9.0"
+"vercel@npm:^69.0.0":
+  version: 69.4.0
+  resolution: "vercel@npm:69.4.0"
   dependencies:
-    "@vercel/backends": "npm:24.0.1"
-    "@vercel/blob": "npm:2.8.0"
-    "@vercel/build-utils": "npm:15.2.1"
-    "@vercel/cli-auth": "npm:0.3.14"
-    "@vercel/cli-config": "npm:0.3.5"
-    "@vercel/cli-support": "npm:65.9.0"
-    "@vercel/container": "npm:24.0.1"
-    "@vercel/detect-agent": "npm:1.2.7"
-    "@vercel/elysia": "npm:24.0.1"
-    "@vercel/express": "npm:24.0.1"
-    "@vercel/fastify": "npm:24.0.1"
-    "@vercel/fun": "npm:1.3.6"
-    "@vercel/go": "npm:27.0.1"
-    "@vercel/h3": "npm:24.0.1"
-    "@vercel/hono": "npm:24.0.1"
-    "@vercel/hydrogen": "npm:25.0.1"
-    "@vercel/koa": "npm:24.0.1"
-    "@vercel/nestjs": "npm:24.0.1"
-    "@vercel/next": "npm:28.0.1"
-    "@vercel/node": "npm:29.0.1"
-    "@vercel/prepare-flags-definitions": "npm:0.6.1"
-    "@vercel/python": "npm:30.0.1"
-    "@vercel/python-analysis": "npm:0.15.2"
-    "@vercel/redwood": "npm:26.0.1"
-    "@vercel/remix-builder": "npm:29.0.1"
-    "@vercel/ruby": "npm:26.0.1"
-    "@vercel/rust": "npm:25.0.1"
-    "@vercel/static-build": "npm:26.0.1"
-    "@vercel/vc-native-darwin-arm64": "npm:65.9.0"
-    "@vercel/vc-native-darwin-x64": "npm:65.9.0"
-    "@vercel/vc-native-linux-arm64": "npm:65.9.0"
-    "@vercel/vc-native-linux-arm64-musl": "npm:65.9.0"
-    "@vercel/vc-native-linux-x64": "npm:65.9.0"
-    "@vercel/vc-native-linux-x64-musl": "npm:65.9.0"
-    chokidar: "npm:4.0.0"
-    esbuild: "npm:0.27.0"
-    jose: "npm:5.9.6"
-    jsonc-parser: "npm:3.3.1"
-    luxon: "npm:^3.4.0"
-    sandbox: "npm:4.11.1"
-    smol-toml: "npm:1.5.2"
-    undici: "npm:5.29.0"
-    uuid: "npm:14.0.1"
-    zod: "npm:4.1.11"
+    "@vercel/cli-support": "npm:69.4.0"
+    "@vercel/vc-native-darwin-arm64": "npm:69.4.0"
+    "@vercel/vc-native-darwin-x64": "npm:69.4.0"
+    "@vercel/vc-native-linux-arm64": "npm:69.4.0"
+    "@vercel/vc-native-linux-arm64-musl": "npm:69.4.0"
+    "@vercel/vc-native-linux-x64": "npm:69.4.0"
+    "@vercel/vc-native-linux-x64-musl": "npm:69.4.0"
+    "@vercel/vc-native-win32-arm64": "npm:69.4.0"
+    "@vercel/vc-native-win32-x64": "npm:69.4.0"
   dependenciesMeta:
     "@vercel/cli-support":
       optional: true
@@ -4240,10 +3937,14 @@ __metadata:
       optional: true
     "@vercel/vc-native-linux-x64-musl":
       optional: true
+    "@vercel/vc-native-win32-arm64":
+      optional: true
+    "@vercel/vc-native-win32-x64":
+      optional: true
   bin:
     vc: dist/vc.js
     vercel: dist/vc.js
-  checksum: 10c0/80a48bbebfe5ebe6716d7e8db1c6fc19de00db2876429c2fbea5f1c01174d1d7794c90140da8ede07607f5f1dee3c360c64918bd6a489fc325420db75e71e394
+  checksum: 10c0/9fb945228b8b6f3a47794a615f73eba9eea08711fa666a8d92be0f69b593920a16d89c06727a5664a61379e4a7716a0aad160c94fa4bd6e85501d8a2c7c7e69d
   languageName: node
   linkType: hard
 
@@ -4297,21 +3998,6 @@ __metadata:
   version: 1.0.2
   resolution: "wrappy@npm:1.0.2"
   checksum: 10c0/56fece1a4018c6a6c8e28fbc88c87e0fbf4ea8fd64fc6c63b18f4acc4bd13e0ad2515189786dd2c30d3eec9663d70f4ecf699330002f8ccb547e4a18231fc9f0
-  languageName: node
-  linkType: hard
-
-"ws@npm:^8.21.0":
-  version: 8.22.0
-  resolution: "ws@npm:8.22.0"
-  peerDependencies:
-    bufferutil: ^4.0.1
-    utf-8-validate: ">=5.0.2"
-  peerDependenciesMeta:
-    bufferutil:
-      optional: true
-    utf-8-validate:
-      optional: true
-  checksum: 10c0/7304d14ef38898dd366a528a85e2da389c4eebf30f4ce8a007bd2dce6025f9b619cefe44fe2354f0bad0ec541b1c9a4da06a3f3e046ab56f01fd52d5784ecfb2
   languageName: node
   linkType: hard
 
@@ -4386,13 +4072,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zod@npm:3.22.4":
-  version: 3.22.4
-  resolution: "zod@npm:3.22.4"
-  checksum: 10c0/7578ab283dac0eee66a0ad0fc4a7f28c43e6745aadb3a529f59a4b851aa10872b3890398b3160f257f4b6817b4ce643debdda4fb21a2c040adda7862cab0a587
-  languageName: node
-  linkType: hard
-
 "zod@npm:4.1.11":
   version: 4.1.11
   resolution: "zod@npm:4.1.11"
@@ -4400,7 +4079,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zod@npm:^4.1.1":
+"zod@npm:4.6.7, zod@npm:^4.6.6":
   version: 4.6.7
   resolution: "zod@npm:4.6.7"
   checksum: 10c0/4ce2eb14034317b7254e347ca37b5ad591cf8333147030cf05b9b5d31692d45073f7f2747aa50cf8c6b29012194d2b22978cecc89969cf34a0d18e89d0ee7d7b
